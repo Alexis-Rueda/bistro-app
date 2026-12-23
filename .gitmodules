@@ -1,0 +1,6 @@
+[submodule "bistro"]
+	path = bistro
+	url = https://github.com/Alexis-Rueda/bistro-api-kafka.git
+[submodule "notifications-service"]
+	path = notifications-service
+	url = https://github.com/Alexis-Rueda/bistro-notifications-service.git
